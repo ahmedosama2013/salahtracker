@@ -21,6 +21,7 @@
             <nav class="view-nav">
                 <button id="nav-today" class="nav-btn active" data-tab="today">Today</button>
                 <button id="nav-history" class="nav-btn" data-tab="history">Calendar &amp; stats</button>
+                <button id="nav-times" class="nav-btn" data-tab="times">Times</button>
             </nav>
         </header>
 
@@ -29,6 +30,7 @@
                 <div class="header-date">
                     <span id="current-date-text"></span>
                 </div>
+                <div id="next-prayer" class="next-prayer"></div>
 
                 <section class="section progress-section">
                     <div class="progress-header">
@@ -135,6 +137,60 @@
                     </div>
                 </section>
             </div>
+
+            <div id="tab-times" class="tab-content">
+                <section class="section">
+                    <h2 class="section-title">Location</h2>
+                    <form id="location-form" class="panel" autocomplete="off">
+                        <div class="field-group">
+                            <label class="field-label" for="city-input">City</label>
+                            <input id="city-input" class="field" type="text" placeholder="Enter city" required>
+                        </div>
+                        <div class="field-group">
+                            <label class="field-label" for="country-input">Country</label>
+                            <input id="country-input" class="field" type="text" placeholder="Enter country" required>
+                        </div>
+                        <div class="field-group">
+                            <label class="field-label" for="method-select">Calculation method</label>
+                            <select id="method-select" class="field">
+                                <option value="">Automatic (based on location)</option>
+                                <option value="1">University of Islamic Sciences, Karachi</option>
+                                <option value="2">ISNA (North America)</option>
+                                <option value="3">Muslim World League</option>
+                                <option value="4">Umm al-Qura (Makkah)</option>
+                                <option value="5">Egyptian General Authority</option>
+                                <option value="15">Moonsighting Committee</option>
+                                <option value="13">Diyanet (Turkey)</option>
+                                <option value="8">Gulf Region</option>
+                                <option value="9">Kuwait</option>
+                                <option value="10">Qatar</option>
+                                <option value="16">Dubai</option>
+                                <option value="11">Singapore</option>
+                                <option value="17">JAKIM (Malaysia)</option>
+                                <option value="20">KEMENAG (Indonesia)</option>
+                                <option value="12">France (UOIF)</option>
+                                <option value="14">Russia</option>
+                                <option value="0">Shia Ithna-Ashari (Jafari)</option>
+                                <option value="7">Tehran</option>
+                            </select>
+                        </div>
+                        <div class="field-group">
+                            <label class="field-label" for="school-select">Asr time</label>
+                            <select id="school-select" class="field">
+                                <option value="0">Standard (Shafi'i, Maliki, Hanbali)</option>
+                                <option value="1">Hanafi</option>
+                            </select>
+                        </div>
+                        <button id="location-submit" type="submit" class="primary-btn">Get prayer times</button>
+                        <p id="times-status" class="status" role="status" aria-live="polite"></p>
+                    </form>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Today's times</h2>
+                    <div id="times-list" class="panel times-list"></div>
+                </section>
+            </div>
         </main>
 
         <footer class="app-footer">
@@ -152,6 +208,7 @@
                     <li><span><strong>Log daily:</strong> tap a prayer on the Today tab to mark it complete</span></li>
                     <li><span><strong>Build streaks:</strong> complete all five each day to grow your streak</span></li>
                     <li><span><strong>Review history:</strong> open the calendar to see stats or edit past days</span></li>
+                    <li><span><strong>Prayer times:</strong> set your city in the Times tab to see the day's prayer times</span></li>
                     <li><span><strong>Saved automatically:</strong> entries stay on this device so they don't disappear</span></li>
                 </ul>
             </div>
