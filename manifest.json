@@ -7,7 +7,7 @@
   "scope": "./",
   "display": "standalone",
   "background_color": "#111311",
-  "theme_color": "#f2c94c",
+  "theme_color": "#111311",
   "orientation": "portrait",
   "lang": "en",
   "dir": "ltr",
