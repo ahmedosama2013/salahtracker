@@ -830,6 +830,10 @@ document.addEventListener('DOMContentLoaded', () => {
         loadPrayerTimes();
     }
     setInterval(tickTimes, 30000);
+
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+    }
     document.addEventListener('visibilitychange', () => {
         if (!document.hidden) tickTimes();
     });
