@@ -13,4 +13,4 @@
 ---
 Made By : ahmedosama2013b@gmail.com
 
-Link : https://ahmedosama2013.github.io/salahtracker/
+Link : https://ahmedosama2013.github.io/salahtracker
